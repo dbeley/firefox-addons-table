@@ -50,6 +50,7 @@ betterttv
 beyond-20
 bibbot
 bilibili-clean-homepage
+biliflashdrop
 bilisponsorblock
 binnen-i-be-gone
 bionic-reader
@@ -311,6 +312,7 @@ lovely-forks
 mailvelope
 mal-sync
 markdownload
+masked-email-manager
 material-icons-for-github
 matte-black-red
 maya-dark
@@ -326,6 +328,7 @@ modheader-firefox
 modrinthify
 momentumdash
 monochromate
+mouse-pinch-to-zoom
 move-unloaded-tabs-for-tst
 movie-web-extension
 mtab
@@ -414,6 +417,7 @@ proton-pass
 proton-vpn-firefox-extension
 protondb-for-steam
 protoots
+purple-private-windows
 purpleadblock
 pushbullet
 pwas-for-firefox
@@ -563,6 +567,7 @@ twitch_5
 twiter-x-video-downloader
 ublacklist
 ublock-origin
+ublock-origin-lite
 ubo-scope
 ukrainian-dictionary
 umatrix
